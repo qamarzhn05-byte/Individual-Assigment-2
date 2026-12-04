@@ -1,6 +1,7 @@
 # Profile Management System
 
-**Course:** CSC584 Enterprise Programming – Individual Assignment 2
+**Course:** CSC584 Enterprise Programming â€“ Individual Assignment 2
+
 **Student Name:** AKMARUSAKINAH BINTI AZHAN
 **Student ID:** 2026117845
 
@@ -8,7 +9,7 @@
 The Profile Management System is a web application that stores and manages student
 profile information in a database. It extends Assignment 1 (HTML, Servlet and JSP)
 by adding a JavaBean, JDBC and a Java DB (Apache Derby) database. The application
-follows the MVC (Model–View–Controller) concept.
+follows the MVC (Modelâ€“Viewâ€“Controller) concept.
 
 | MVC | Component |
 |-----|-----------|
@@ -30,10 +31,10 @@ follows the MVC (Model–View–Controller) concept.
 - Display the submitted profile after it is saved (`profile.jsp`)
 - View all student profiles in a table (`index.jsp`)
 - View an individual student profile with a user icon (`studentProfile.jsp`)
-- **Option A – Search** profiles by Student ID or Name
-- **Option B – Edit** profile information
-- **Option C – Delete** profile records (with confirmation)
-- **Option D – Filter** profiles by Programme and Hobbies
+- **Option A â€“ Search** profiles by Student ID or Name
+- **Option B â€“ Edit** profile information
+- **Option C â€“ Delete** profile records (with confirmation)
+- **Option D â€“ Filter** profiles by Programme and Hobbies
 - Purple-themed, consistent interface across all pages
 
 ## Database
